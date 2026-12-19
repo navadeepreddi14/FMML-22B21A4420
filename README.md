@@ -1,3 +1,10 @@
+![Modern Machine Learning — FMML coursework and regression notebooks](.github/readme-banner.svg)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-E97627?style=for-the-badge&logo=jupyter&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge)
+![Colab](https://img.shields.io/badge/Colab-B45309?style=for-the-badge&logo=googlecolab&logoColor=white)
+
 # Foundations of Modern Machine Learning
 
 A collection of FMML coursework and lab notebooks. Start with [Regression Lab 1](Regression_Lab_1.ipynb) to see how the choice of model affects the shape of a fitted curve.
