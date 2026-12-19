@@ -1,2 +1,14 @@
-# FMML-22B21A4420
-submition of projects and lab FMML
+# Foundations of Modern Machine Learning
+
+A collection of FMML coursework and lab notebooks. Start with [Regression Lab 1](Regression_Lab_1.ipynb) to see how the choice of model affects the shape of a fitted curve.
+
+## Try the regression lab
+
+1. [Open the notebook in Colab](https://colab.research.google.com/github/navadeepreddi14/FMML-22B21A4420/blob/main/Regression_Lab_1.ipynb) and save a working copy.
+2. Run the setup and data cells before fitting a line.
+3. Compare the line with the polynomial fit. Keep the observations fixed when comparing mean squared errors.
+4. Plot the residuals. A curved pattern can reveal structure that a straight line missed.
+
+For a reproducible comparison, record the random seed, polynomial degree and data split. Report training and held-out errors separately.
+
+The notebooks retain their original instructional material and credits.
